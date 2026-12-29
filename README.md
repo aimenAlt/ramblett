@@ -5,17 +5,8 @@ Type or speak anything into one box. It is saved at once, and AI turns it into n
 <p align="center">
   <a href="https://ramblett.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/home-dark-1440.png">
-      <img src="assets/home-light-1440.png" width="720" alt="Ramblett on the web: one capture saved as an event, a to-do and a note, above a to-do list">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://ramblett.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark-1440.png">
-      <img src="assets/calendar-light-1440.png" width="720" alt="Ramblett on the web: the calendar week view">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/iphone-dark.webp">
+      <img src="assets/iphone-light.webp" width="460" alt="Ramblett on iPhone: one sentence in the capture box, and the event, to-do, note and grocery item it became">
     </picture>
   </a>
 </p>
@@ -37,6 +28,15 @@ A calm app with little text on screen, native-feeling on each platform. I judged
 - One schema-validated model call per capture, with a second provider as failover.
 - Over 400 eval cases gate every model and prompt change.
 - Over 5,000 database test assertions, about 2,700 test files, 164 browser specs and 67 on-device flows.
+
+<p align="center">
+  <a href="https://ramblett.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/home-dark-1440.png">
+      <img src="assets/home-light-1440.png" width="720" alt="The same app on the web: one capture saved as an event, a to-do and a note, above a to-do list">
+    </picture>
+  </a>
+</p>
 
 ## How I built it
 
