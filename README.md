@@ -17,17 +17,17 @@ A calm app with little text on screen, native-feeling on each platform. I judged
 
 ## What I decided
 
-- Privacy is the promise: phone numbers, emails and card numbers are masked before text reaches an AI model.
+- Privacy is the promise: phone numbers, emails and card numbers are masked before the AI sorts the text.
 - A deliberately small product: one capture box, three views.
 - Capture works offline and syncs later.
 
-## What I built
+## What it is made of
 
 - Expo / React Native on a Supabase (Postgres) backend, with 29 edge functions.
 - Row-level security on every table, enforced by a database test.
 - One schema-validated model call per capture, with a second provider as failover.
 - Over 400 eval cases gate every model and prompt change.
-- Over 5,000 database test assertions, about 2,700 test files, 164 browser specs and 67 on-device flows.
+- Over 5,000 database test assertions, about 2,700 test files, 175 browser specs and 67 on-device flows.
 
 <p align="center">
   <a href="https://ramblett.com">
@@ -40,13 +40,11 @@ A calm app with little text on screen, native-feeling on each platform. I judged
 
 ## How I built it
 
-I acted as CTO of a team of AI coding agents (Claude Code) under written rules:
+I directed a team of AI coding agents (Claude Code) under written rules:
 
 - Agent roles from intern to senior, plus an independent read-only reviewer, each with its own model, tools and limits.
 - A failing test before every fix, and independent review.
-- A release gate that refuses a store build unless every device passed on that exact commit.
-- A check that flags any change that loosens a test, and spending limits.
-
-**The more that is at stake, the less I delegate to AI.**
+- A release gate that refused a store build unless every device had passed on that exact commit.
+- A check that flagged any change that loosened a test, and spending limits.
 
 [ramblett.com](https://ramblett.com) · [altaiyeb.info](https://altaiyeb.info) · [LinkedIn](https://linkedin.com/in/aimen-altaiyeb)
