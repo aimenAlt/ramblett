@@ -1,6 +1,6 @@
 ## Ramblett
 
-Type or speak anything into one box. It is saved at once, and AI turns it into notes, to-dos and calendar events. iOS, Android and web from one codebase, in private beta at [ramblett.com](https://ramblett.com). The source is private; this page is a showcase.
+Type or speak anything into one box. It is saved at once, and AI turns it into notes, to-dos and calendar events. iOS, Android and web from one codebase. Anyone can use it on the web at [ramblett.com](https://ramblett.com), and the iPhone and Android apps are in beta. The source is private; this page is a showcase.
 
 <p align="center">
   <a href="https://ramblett.com">
